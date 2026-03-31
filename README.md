@@ -51,8 +51,8 @@ backend/ config/ models/ routes/ middleware/ server.js
 
 Clone the repository:
 
-git clone https://github.com/your-username/your-repo-name.git cd
-your-repo-name
+git clone https://github.com/suvhs/Haven.git 
+
 
 Backend setup:
 
