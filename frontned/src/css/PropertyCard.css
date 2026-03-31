@@ -1,0 +1,144 @@
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: default;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+  }
+  
+  /* Image */
+  .card__image-wrap {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    background: #e8e4df;
+  }
+  .card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .card__tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #c4622d;
+    color: #fff;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 99px;
+  }
+  
+  .card__heart {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    display: grid;
+    place-items: center;
+    color: #999;
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    transition: transform 0.15s, background 0.15s;
+  }
+  .card__heart:hover {
+    background: #fff;
+    transform: scale(1.1);
+  }
+  .card__heart--active {
+    color: #c4622d;
+  }
+  .card__heart--disabled {
+    cursor: not-allowed;
+  }
+  
+  /* Body */
+  .card__body {
+    padding: 16px 18px 18px;
+  }
+  
+  .card__title {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  
+  .card__location {
+    font-size: 0.8125rem;
+    color: #999;
+    margin-bottom: 12px;
+  }
+  
+  /* Stats row */
+  .card__stats {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .card__stat {
+    text-align: center;
+  }
+  .card__stat-value {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #111;
+  }
+  .card__stat-label {
+    font-size: 0.6875rem;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  
+  /* Footer */
+  .card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+  }
+  .card__price {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    color: #c4622d;
+  }
+  
+  .card__save {
+    background: #c4622d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .card__save:hover {
+    opacity: 0.88;
+  }
+  .card__save--saved {
+    background: #fdf0ea;
+    color: #a34d20;
+  }
+  .card__save:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }

@@ -1,0 +1,129 @@
+.properties {
+    min-height: 100vh;
+    background: #f7f5f3;
+  }
+  
+  .properties__main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 48px 32px;
+  }
+  
+  .properties__header {
+    margin-bottom: 28px;
+  }
+  
+  .properties__title {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    color: #111;
+    margin-bottom: 6px;
+  }
+  
+  .properties__count {
+    font-size: 0.9375rem;
+    color: #999;
+  }
+  
+  .properties__toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  .properties__search-wrap {
+    position: relative;
+    flex: 1 1 240px;
+  }
+  
+  .properties__search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.9rem;
+    color: #999;
+    pointer-events: none;
+  }
+  
+  .properties__search {
+    width: 100%;
+    padding: 9px 14px 9px 36px;
+    border: 1.5px solid #eee;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 0.9rem;
+    color: #111;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.15s;
+    box-sizing: border-box;
+  }
+  
+  .properties__search:focus {
+    border-color: #c4622d;
+  }
+  
+  .properties__filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .properties__filter {
+    padding: 7px 16px;
+    border-radius: 99px;
+    border: 1.5px solid #eee;
+    background: #fff;
+    color: #555;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  
+  .properties__filter:hover {
+    border-color: #c4622d;
+    color: #c4622d;
+  }
+  
+  .properties__filter--active {
+    border-color: #c4622d;
+    background: #fdf0ea;
+    color: #a34d20;
+  }
+  
+  .properties__filter--active:hover {
+    border-color: #c4622d;
+    color: #a34d20;
+  }
+  
+  .properties__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 22px;
+  }
+  
+  .properties__empty {
+    text-align: center;
+    padding: 64px 32px;
+    color: #999;
+  }
+  
+  .properties__empty-icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+  }
+  
+  .properties__empty-title {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    color: #111;
+  }
+  
+  .properties__empty-sub {
+    margin-top: 6px;
+    font-size: 0.9rem;
+  }

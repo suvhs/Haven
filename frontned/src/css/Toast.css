@@ -1,0 +1,39 @@
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: none; }
+  }
+  
+  .toast {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    max-width: 340px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    animation: slideUp 0.22s ease-out;
+  }
+  
+  .toast--success {
+    background: #2e7d4f;
+  }
+  
+  .toast--error {
+    background: #c0392b;
+  }
+  
+  .toast__icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  
+  .toast__message {
+    line-height: 1.4;
+  }

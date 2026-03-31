@@ -1,0 +1,35 @@
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .field__label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 0.01em;
+  }
+  
+  .field__input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    color: #111;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.15s;
+    box-sizing: border-box;
+  }
+  
+  .field__input--error {
+    border-color: #d9534f;
+  }
+  
+  .field__error {
+    font-size: 13px;
+    color: #d9534f;
+    margin-top: 2px;
+  }

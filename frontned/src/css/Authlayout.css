@@ -1,0 +1,108 @@
+.auth-grid {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .auth-left {
+    background: #1a1a2e;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .auth-blob {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .auth-blob--top {
+    top: -80px;
+    right: -80px;
+    width: 320px;
+    height: 320px;
+    background: rgba(196, 98, 45, 0.12);
+  }
+  .auth-blob--bottom {
+    bottom: -60px;
+    left: -40px;
+    width: 220px;
+    height: 220px;
+    background: rgba(196, 98, 45, 0.08);
+  }
+  
+  .auth-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .auth-logo__name {
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    color: #fff;
+    letter-spacing: -0.01em;
+  }
+  
+  .auth-hero__heading {
+    font-family: Georgia, serif;
+    font-size: 2.4rem;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .auth-hero__sub {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1.6;
+    max-width: 340px;
+  }
+  
+  .auth-quote {
+    border-left: 2px solid #c4622d;
+    padding-left: 16px;
+  }
+  .auth-quote__text {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .auth-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px;
+    background: #f9f9f7;
+  }
+  
+  .auth-form-box {
+    width: 100%;
+    max-width: 400px;
+  }
+  .auth-form-box__title {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #111;
+    margin-bottom: 6px;
+  }
+  .auth-form-box__subtitle {
+    font-size: 15px;
+    color: #888;
+    margin-bottom: 32px;
+  }
+  
+  .auth-footer {
+    margin-top: 28px;
+    text-align: center;
+    font-size: 14px;
+    color: #888;
+  }
+  .auth-footer__link {
+    color: #c4622d;
+    font-weight: 600;
+    text-decoration: none;
+  }

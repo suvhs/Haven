@@ -1,0 +1,41 @@
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  
+  .login-form__error {
+    background: #fdf0ea;
+    border: 1px solid #c4622d;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 0.875rem;
+    color: #c4622d;
+  }
+  
+  .login-form__btn {
+    margin-top: 6px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.01em;
+    transition: background 0.2s;
+  }
+  
+  .login-form__btn:hover {
+    background: #c4622d;
+  }
+  
+  .login-form__btn--loading {
+    background: #ddd;
+    cursor: not-allowed;
+  }
+  
+  .login-form__btn--loading:hover {
+    background: #ddd;
+  }
